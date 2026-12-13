@@ -1,6 +1,6 @@
 // StudentOS frontend — connects to the FastAPI endpoints in main.py.
 
-const API_BASE = "http://127.0.0.1:8000"; // Change this if your backend runs elsewhere.
+const API_BASE = " https://fastapi-and-postgres-backend-1.onrender.com"; // Change this if your backend runs elsewhere.
 const PAGE_SIZE = 10;
 
 const $ = (selector) => document.querySelector(selector);
