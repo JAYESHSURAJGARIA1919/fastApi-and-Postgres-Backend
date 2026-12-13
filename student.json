@@ -1,0 +1,41 @@
+ {
+    "S001": {
+        "name": "Aarav Sharma",
+        "age": 20,
+        "course": "Python Backend Development",
+        "city": "Pune",
+        "marks": 85
+    },
+
+    "S002": {
+        "name": "Riya Patel",
+        "age": 21,
+        "course": "Data Science",
+        "city": "Mumbai",
+        "marks": 92
+    },
+
+    "S003": {
+        "name": "Rahul Verma",
+        "age": 19,
+        "course": "Computer Science",
+        "city": "Delhi",
+        "marks": 78
+    },
+
+    "S004": {
+        "name": "Ananya Gupta",
+        "age": 22,
+        "course": "Artificial Intelligence",
+        "city": "Bangalore",
+        "marks": 95
+    },
+
+    "S005": {
+        "name": "Karan Mehta",
+        "age": 20,
+        "course": "Web Development",
+        "city": "Jaipur",
+        "marks": 88
+    }
+}
